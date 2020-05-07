@@ -49,19 +49,11 @@ https://en.proft.me/2019/11/5/getting-started-alamofire-and-swiftyjson/
 hiroki3290@gmail.comのMy projectのAPI key  
 AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
 
-https://maps.googleapis.com/maps/api/directions/json?
-origin=Toronto&destination=Montreal
-&key=AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
+https://maps.googleapis.com/maps/api/directions/json?origin=Toronto&destination=Montreal&key=AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
 
-https://maps.googleapis.com/maps/api/directions/json?
-origin=place_id:ChIJ685WIFYViEgRHlHvBbiD5nE
-&destination=place_id:ChIJA01I-8YVhkgRGJb0fW4UX7Y
-&key=AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
+https://maps.googleapis.com/maps/api/directions/json?origin=place_id:ChIJ685WIFYViEgRHlHvBbiD5nE&destination=place_id:ChIJA01I-8YVhkgRGJb0fW4UX7Y&key=AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
 
-https://maps.googleapis.com/maps/api/directions/json?
-origin=35.706031,139.706818
-&destination=35.669798,139.7639302
-&key=AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
+https://maps.googleapis.com/maps/api/directions/json?origin=35.706031,139.706818&destination=35.669798,139.7639302&key=AIzaSyDiyMJF8nyHzfuSTbuZIjJiOEFNDAloKbY  
 
 
 Urlの命名の仕組み  
